@@ -21,7 +21,7 @@ let package = Package(
         ),
         .package(
             url: "https://github.com/bytedance/AdsGlobalPackage",
-            exact: "8.4.0-release.9"
+            exact: "8.5.0-release.5"
         ),
     ],
     targets: [
@@ -37,7 +37,7 @@ let package = Package(
             path: "VAMPPangleAdapterTarget"
         ),
         .binaryTarget(name: "VAMPPangleAdapter",
-                      url: "https://github.com/AdGeneration/VAMP-Pangle-iOS-Adapter/releases/download/8.4.900/VAMPPangleAdapter-v8.4.900.zip",
-                      checksum: "05f5cea2bf61d3576fff989c00ddd0a683d0b0934aa4a963e93a1cf1c2f93ce6")
+                      url: "https://github.com/AdGeneration/VAMP-Pangle-iOS-Adapter/releases/download/8.5.500/VAMPPangleAdapter-v8.5.500.zip",
+                      checksum: "bb0b6ba1a407a4969d6cb8645a6d85f08d48fa36a827cafeaeb5eec76a2e4c52")
     ]
 )
